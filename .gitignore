@@ -1,0 +1,62 @@
+# === Patient data — never publish ===
+ct_data/
+ct_nifti/
+ct_processed/
+wsi_data/
+patches/
+features_uni2/
+features_ct/
+pretrained_weights/
+
+# Patient ID mapping — contains real TCGA patient IDs
+paired_patients.tsv
+gdc_wsi_manifest_small.txt
+gdc_manifest.txt
+tcia_all_patient_ids.txt
+ct_processed_patient_ids.txt
+
+# === Model weights / large binaries ===
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.svs
+*.dcm
+*.nii
+*.nii.gz
+
+# === Results that may embed patient IDs in filenames ===
+fusion_results/
+ablation_results/
+
+# === Secrets / environment ===
+.env
+.env.*
+*.key
+huggingface_token.txt
+**/secrets/
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pkl
+*.pickle
+*.log
+*.ipynb
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# === Data outputs that may contain patient IDs ===
+*.csv
+*.tsv
+*.json
+
+# === OS / editor ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# === Outputs dir (your local Claude scratch outputs, not project deliverables) ===
+outputs/
